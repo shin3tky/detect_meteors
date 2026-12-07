@@ -42,7 +42,7 @@ uv run detect-meteors --help
 | ライブラリ | 固定バージョン |
 | --- | --- |
 | `ruff` | `0.17.5` |
-| `ty` | `0.0.104` |
+| `ty` | `1.2.0` |
 | `pre-commit` | `4.7.0` |
 | `coverage` | `7.17.3` |
 
