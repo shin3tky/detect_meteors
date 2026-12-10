@@ -65,7 +65,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "ty==1.2.0",
     "pre-commit==4.7.0",
     "coverage==7.17.4",
