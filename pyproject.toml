@@ -55,7 +55,7 @@ classifiers = [
 
 dependencies = [
     "numpy==2.5.5",
-    "opencv-python==5.0.0.93",
+    "opencv-python==5.1.0.95",
     "rawpy==0.28.0",
     "psutil==7.2.2",
     "pillow==13.0.0",
@@ -65,7 +65,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "ty==1.4.0",
     "pre-commit==4.7.0",
     "coverage==7.18.0",
