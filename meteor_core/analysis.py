@@ -213,18 +213,18 @@ def load_reproduction_settings(
                 str(exc), filepath=str(path), config_key="hough_difference_mode"
             ) from exc
         recorded_keys = set()
-        for field in ("params", "processing_params"):
-            recorded = progress.get(field, {})
+        for param_key in ("params", "processing_params"):
+            recorded = progress.get(param_key, {})
             if not isinstance(recorded, dict):
                 raise MeteorConfigError(
                     "Recorded parameters must be a mapping",
                     filepath=str(path),
-                    config_key=field,
+                    config_key=param_key,
                 )
             _validated_params(recorded)
             values.update(recorded)
             recorded_keys.update(recorded)
-            sources.update(dict.fromkeys(recorded, f"progress.{field}"))
+            sources.update(dict.fromkeys(recorded, f"progress.{param_key}"))
         if recorded_keys != set(values):
             limitations.append("incomplete_recorded_parameters")
         if "roi" in progress:
